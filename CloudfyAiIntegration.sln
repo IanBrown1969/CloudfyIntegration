@@ -1,0 +1,55 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudfyAiIntegration.Core", "src\CloudfyAiIntegration.Core\CloudfyAiIntegration.Core.csproj", "{A1E4A35B-D3F8-4A1C-9E4F-7B8B1A0D6392}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudfyAiIntegration.Infrastructure", "src\CloudfyAiIntegration.Infrastructure\CloudfyAiIntegration.Infrastructure.csproj", "{B2F5C67C-E4A9-5B2D-0F5A-8C9C2B1E7403}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudfyAiIntegration.GatewayApi", "src\CloudfyAiIntegration.GatewayApi\CloudfyAiIntegration.GatewayApi.csproj", "{C3D6D78D-F5B0-6C3E-106B-9D0D3C2F8514}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudfyAiIntegration.Erp.Mock", "src\plugins\CloudfyAiIntegration.Erp.Mock\CloudfyAiIntegration.Erp.Mock.csproj", "{D4E7E89E-06C1-7D4F-217C-A01E4D3F9625}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudfyAiIntegration.Erp.NetSuite", "src\plugins\CloudfyAiIntegration.Erp.NetSuite\CloudfyAiIntegration.Erp.NetSuite.csproj", "{E5F8F9AF-17D2-8E50-328D-B12F5E4F0736}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudfyAiIntegration.Erp.Sap", "src\plugins\CloudfyAiIntegration.Erp.Sap\CloudfyAiIntegration.Erp.Sap.csproj", "{F6A90AB0-28E3-9F61-439E-C23F6F5F1847}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudfyAiIntegration.UnitTests", "tests\CloudfyAiIntegration.UnitTests\CloudfyAiIntegration.UnitTests.csproj", "{E1A2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1E4A35B-D3F8-4A1C-9E4F-7B8B1A0D6392}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1E4A35B-D3F8-4A1C-9E4F-7B8B1A0D6392}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1E4A35B-D3F8-4A1C-9E4F-7B8B1A0D6392}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1E4A35B-D3F8-4A1C-9E4F-7B8B1A0D6392}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2F5C67C-E4A9-5B2D-0F5A-8C9C2B1E7403}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2F5C67C-E4A9-5B2D-0F5A-8C9C2B1E7403}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2F5C67C-E4A9-5B2D-0F5A-8C9C2B1E7403}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2F5C67C-E4A9-5B2D-0F5A-8C9C2B1E7403}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3D6D78D-F5B0-6C3E-106B-9D0D3C2F8514}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3D6D78D-F5B0-6C3E-106B-9D0D3C2F8514}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3D6D78D-F5B0-6C3E-106B-9D0D3C2F8514}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3D6D78D-F5B0-6C3E-106B-9D0D3C2F8514}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4E7E89E-06C1-7D4F-217C-A01E4D3F9625}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4E7E89E-06C1-7D4F-217C-A01E4D3F9625}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4E7E89E-06C1-7D4F-217C-A01E4D3F9625}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4E7E89E-06C1-7D4F-217C-A01E4D3F9625}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5F8F9AF-17D2-8E50-328D-B12F5E4F0736}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5F8F9AF-17D2-8E50-328D-B12F5E4F0736}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5F8F9AF-17D2-8E50-328D-B12F5E4F0736}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5F8F9AF-17D2-8E50-328D-B12F5E4F0736}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6A90AB0-28E3-9F61-439E-C23F6F5F1847}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6A90AB0-28E3-9F61-439E-C23F6F5F1847}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6A90AB0-28E3-9F61-439E-C23F6F5F1847}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6A90AB0-28E3-9F61-439E-C23F6F5F1847}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1A2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1A2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1A2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1A2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
